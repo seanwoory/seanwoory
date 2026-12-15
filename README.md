@@ -1,5 +1,7 @@
 # Sungwoo Lee
 
+<img src="https://avatars.githubusercontent.com/u/122414591?v=4" width="160" alt="Sungwoo Lee">
+
 ## Education
 
 M.S. (2021~2023)  
@@ -18,7 +20,7 @@ Department of Chemical Engineering, [University of Seoul](https://www.uos.ac.kr/
 - Research Volunteer, [University of Seoul](https://www.uos.ac.kr/), Oct 2020 - Feb 2021
 - Software developer, [Samsung Software Academy For Youth](https://www.ssafy.com/), Jan 2023 - Jul 2023
 - xEV Battery Cell Development, [Samsung SDI](https://www.samsungsdi.co.kr/), Oct 2023 - Jun 2026
-- Semiconductor engineer at a semiconductor company, Jul 2026 - Present
+- Semiconductor DA (Data Analysis) / defect analysis at a semiconductor company, Jul 2026 - Present
 
 
 ## Research
