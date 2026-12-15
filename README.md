@@ -1,7 +1,5 @@
 # Sungwoo Lee
 
-<img src="https://avatars.githubusercontent.com/u/122414591?v=4" width="160" alt="Sungwoo Lee">
-
 ## Education
 
 M.S. (2021~2023)  
